@@ -14,6 +14,10 @@ This is a Cadmus API layer customized for the PRJ project. Most of its code is d
 
 ## History
 
+- 2025-06-03:
+  - updated packages.
+  - updated preview profile.
+
 ### 5.0.2
 
 - 2025-04-16:
